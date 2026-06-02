@@ -92,6 +92,7 @@ xcuserdata
 # Obj-C/Swift specific
 *.hmap
 *.ipa
+Package.resolved
 
 # Performance test baselines
 *.xcbaseline
